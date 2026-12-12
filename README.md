@@ -28,20 +28,23 @@ This repository/documentation describes the intended design and its verification
 
 ## 2. Intended hardware
 
-| Component | Quantity | Intended function |
-| :--- | :---: | :--- |
-| Arduino Nano | 1 | Main controller |
-| TB6612FNG motor-driver module | 1 | Dual DC motor control |
-| LM7805 | 1 | 5 V linear regulation |
-| Push buttons | 2 | User inputs |
-| LEDs | 2 | Status indication |
-| Electrolytic capacitor | 1 shown in reference | Power decoupling |
-| Power switch | 1 | Main power control |
-| Sensor connector | 1 | Eight analog inputs, 5 V and GND |
-| Battery screw terminal | 1 | Battery input |
-| Motor screw terminals | 2 | Motor A and Motor B outputs |
-| Arduino Nano socket/header | 1 set | Removable Nano mounting |
-| TB6612FNG module socket/header | 1 set | Removable driver mounting |
+| Ref | Component | Exact Part / Package & KiCad Footprint | Qty | Intended function |
+| :--- | :--- | :--- | :---: | :--- |
+| `A1` | Arduino Nano | Arduino Nano v3 (ATmega328P, CH340, USB-C clone as pictured) — `Module:Arduino_Nano` | 1 | Main controller |
+| `U2` | TB6612FNG motor-driver module | HW-166 TB6612FNG dual motor-driver module — `BLUEPRINT01:TB6612FNG_Module_HW166_2x8_W15.24mm` | 1 | Dual DC motor control |
+| `U1` | LM7805 voltage regulator | LM7805 / L7805CV (`TO-220-3` vertical) — `Package_TO_SOT_THT:TO-220-3_Vertical` | 1 | 5 V linear regulation |
+| `D1` | Protection diode | SMA (`DO-214AC`) Schottky diode (≥ 3 A, e.g. `SS34` or `SS36`; P/N unverified in manual) — `Diode_SMD:D_SMA` | 1 | Reverse-polarity protection |
+| `C1` | Electrolytic capacitor | `100 µF` radial electrolytic (6.3 mm, 2.5 mm pitch; voltage rating unverified) — `Capacitor_THT:CP_Radial_D6.3mm_P2.50mm` | 1 | Main power decoupling |
+| `C2` | 5 V decoupling capacitor | `0.1 µF` (`100 nF`) `0603` ceramic MLCC (suggested `X7R`, ≥ 16 V) — `Capacitor_SMD:C_0603_1608Metric` | 1 | LM7805 5 V output decoupling |
+| `SW1` | Power switch (`PWR`) | Right-angle SPDT slide switch (`OS102011MA1QN1` or equivalent, unverified) — `Button_Switch_THT:SW_Slide_SPDT_Angled_CK_OS102011MA1Q` | 1 | Main power control |
+| `SW2`, `SW3` | Push buttons (`LB`, `RB`) | `6×6 mm` THT tactile switch — `Button_Switch_THT:SW_PUSH_6mm` | 2 | User inputs (`LB` on `D2`, `RB` on `D10`) |
+| `LED1`, `LED2` | Status LEDs | `3 mm` THT LED (red per photo; resistor values unresolved) — `LED_THT:LED_D3.0mm` | 2 | Status indication (`LED1` on `D11`, `LED2` on `D12`) |
+| `J2` | Sensor connector (`SENSOR`) | `1×10` `2.54 mm` vertical male pin header — `Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical` | 1 | Eight analog inputs (`A0`–`A7`), `+5V`, and `GND` |
+| `J1` | Battery screw terminal (`BATTERY`) | 2-pos `5.0/5.08 mm` screw terminal (`KF301-2P` style) — `TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal` | 1 | Battery input |
+| `J3`, `J4` | Motor screw terminals (`MOTOR L`, `MOTOR R`) | 2-pos `5.0/5.08 mm` screw terminal (`KF301-2P` style) — `TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal` | 2 | Motor A (`MOTOR L`) and Motor B (`MOTOR R`) outputs |
+| — | Arduino Nano socket/header | `2× 1×15` `2.54 mm` female header | 1 set | Removable Nano mounting |
+| — | TB6612FNG module socket/header | `2× 1×8` `2.54 mm` female header | 1 set | Removable driver mounting |
+| `H1`–`H4` | Mounting holes | `M3` (`Ø3.2 mm`) — `MountingHole:MountingHole_3.2mm_M3` | 4 | Mechanical PCB mounting |
 
 > **Component restriction:** The reconstruction is intended to retain this component architecture. Do not add, remove, or substitute components without an explicit design review and approval.
 
