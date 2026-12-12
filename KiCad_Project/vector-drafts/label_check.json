@@ -1,0 +1,482 @@
+[
+ {
+  "label": "D11 LED1",
+  "pad": "A1.14",
+  "padAt": [
+   147.32,
+   123.6
+  ],
+  "labelCentre": [
+   147.35,
+   125.95
+  ],
+  "nameOk": true,
+  "net": "/LED1",
+  "netOk": true,
+  "distMm": 2.35
+ },
+ {
+  "label": "D12 LED2",
+  "pad": "A1.15",
+  "padAt": [
+   149.86,
+   123.6
+  ],
+  "labelCentre": [
+   149.9,
+   127.35
+  ],
+  "nameOk": true,
+  "net": "/LED2",
+  "netOk": true,
+  "distMm": 3.75
+ },
+ {
+  "label": "RST",
+  "pad": "A1.28",
+  "padAt": [
+   119.38,
+   108.36
+  ],
+  "labelCentre": [
+   119.38,
+   110.2
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 1.84
+ },
+ {
+  "label": "5V",
+  "pad": "A1.27",
+  "padAt": [
+   121.92,
+   108.36
+  ],
+  "labelCentre": [
+   121.92,
+   110.2
+  ],
+  "nameOk": true,
+  "net": "+5V",
+  "netOk": true,
+  "distMm": 1.84
+ },
+ {
+  "label": "D2 LB",
+  "pad": "A1.5",
+  "padAt": [
+   124.46,
+   123.6
+  ],
+  "labelCentre": [
+   124.46,
+   120.36
+  ],
+  "nameOk": true,
+  "net": "/LB",
+  "netOk": true,
+  "distMm": 3.24
+ },
+ {
+  "label": "D3 PWMA",
+  "pad": "A1.6",
+  "padAt": [
+   127.0,
+   123.6
+  ],
+  "labelCentre": [
+   127.0,
+   119.54
+  ],
+  "nameOk": true,
+  "net": "/PWMA",
+  "netOk": true,
+  "distMm": 4.06
+ },
+ {
+  "label": "D4 AIN2",
+  "pad": "A1.7",
+  "padAt": [
+   129.54,
+   123.6
+  ],
+  "labelCentre": [
+   129.54,
+   119.82
+  ],
+  "nameOk": true,
+  "net": "/AIN2",
+  "netOk": true,
+  "distMm": 3.78
+ },
+ {
+  "label": "D5 AIN1",
+  "pad": "A1.8",
+  "padAt": [
+   132.08,
+   123.6
+  ],
+  "labelCentre": [
+   132.08,
+   119.82
+  ],
+  "nameOk": true,
+  "net": "/AIN1",
+  "netOk": true,
+  "distMm": 3.78
+ },
+ {
+  "label": "D6 STDBY",
+  "pad": "A1.9",
+  "padAt": [
+   134.62,
+   123.6
+  ],
+  "labelCentre": [
+   134.62,
+   119.39
+  ],
+  "nameOk": true,
+  "net": "/STBY",
+  "netOk": true,
+  "distMm": 4.21
+ },
+ {
+  "label": "D7 BIN1",
+  "pad": "A1.10",
+  "padAt": [
+   137.16,
+   123.6
+  ],
+  "labelCentre": [
+   137.16,
+   119.77
+  ],
+  "nameOk": true,
+  "net": "/BIN1",
+  "netOk": true,
+  "distMm": 3.83
+ },
+ {
+  "label": "D8 BIN2",
+  "pad": "A1.11",
+  "padAt": [
+   139.7,
+   123.6
+  ],
+  "labelCentre": [
+   139.7,
+   119.77
+  ],
+  "nameOk": true,
+  "net": "/BIN2",
+  "netOk": true,
+  "distMm": 3.83
+ },
+ {
+  "label": "D9 PWMB",
+  "pad": "A1.12",
+  "padAt": [
+   142.24,
+   123.6
+  ],
+  "labelCentre": [
+   142.24,
+   119.49
+  ],
+  "nameOk": true,
+  "net": "/PWMB",
+  "netOk": true,
+  "distMm": 4.11
+ },
+ {
+  "label": "D10 RB",
+  "pad": "A1.13",
+  "padAt": [
+   144.78,
+   123.6
+  ],
+  "labelCentre": [
+   144.78,
+   119.96
+  ],
+  "nameOk": true,
+  "net": "/RB",
+  "netOk": true,
+  "distMm": 3.64
+ },
+ {
+  "label": "3V3",
+  "pad": "A1.17",
+  "padAt": [
+   147.32,
+   108.36
+  ],
+  "labelCentre": [
+   147.32,
+   105.57
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 2.79
+ },
+ {
+  "label": "D13",
+  "pad": "A1.16",
+  "padAt": [
+   149.86,
+   108.36
+  ],
+  "labelCentre": [
+   149.86,
+   105.52
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 2.84
+ },
+ {
+  "label": "VIN",
+  "pad": "A1.30",
+  "padAt": [
+   114.3,
+   108.36
+  ],
+  "labelCentre": [
+   114.3,
+   110.89
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 2.53
+ },
+ {
+  "label": "D1 TX",
+  "pad": "A1.1",
+  "padAt": [
+   114.3,
+   123.6
+  ],
+  "labelCentre": [
+   114.6,
+   127.01
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 3.42
+ },
+ {
+  "label": "GND",
+  "pad": "A1.29",
+  "padAt": [
+   116.84,
+   108.36
+  ],
+  "labelCentre": [
+   116.84,
+   111.13
+  ],
+  "nameOk": true,
+  "net": "GND",
+  "netOk": true,
+  "distMm": 2.77
+ },
+ {
+  "label": "D0 RX",
+  "pad": "A1.2",
+  "padAt": [
+   116.84,
+   123.6
+  ],
+  "labelCentre": [
+   116.84,
+   127.09
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 3.49
+ },
+ {
+  "label": "RST",
+  "pad": "A1.3",
+  "padAt": [
+   119.38,
+   123.6
+  ],
+  "labelCentre": [
+   119.38,
+   126.41
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 2.81
+ },
+ {
+  "label": "GND",
+  "pad": "A1.4",
+  "padAt": [
+   121.92,
+   123.6
+  ],
+  "labelCentre": [
+   121.92,
+   126.53
+  ],
+  "nameOk": true,
+  "net": "GND",
+  "netOk": true,
+  "distMm": 2.93
+ },
+ {
+  "label": "A7 SEN8",
+  "pad": "A1.26",
+  "padAt": [
+   124.46,
+   108.36
+  ],
+  "labelCentre": [
+   124.46,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A7",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A6 SEN7",
+  "pad": "A1.25",
+  "padAt": [
+   127.0,
+   108.36
+  ],
+  "labelCentre": [
+   127.0,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A6",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A5 SEN6",
+  "pad": "A1.24",
+  "padAt": [
+   129.54,
+   108.36
+  ],
+  "labelCentre": [
+   129.54,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A5",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A4 SEN5",
+  "pad": "A1.23",
+  "padAt": [
+   132.08,
+   108.36
+  ],
+  "labelCentre": [
+   132.08,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A4",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A3 SEN4",
+  "pad": "A1.22",
+  "padAt": [
+   134.62,
+   108.36
+  ],
+  "labelCentre": [
+   134.62,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A3",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A2 SEN3",
+  "pad": "A1.21",
+  "padAt": [
+   137.16,
+   108.36
+  ],
+  "labelCentre": [
+   137.16,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A2",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A1 SEN2",
+  "pad": "A1.20",
+  "padAt": [
+   139.7,
+   108.36
+  ],
+  "labelCentre": [
+   139.7,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A1",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "A0 SEN1",
+  "pad": "A1.19",
+  "padAt": [
+   142.24,
+   108.36
+  ],
+  "labelCentre": [
+   142.24,
+   112.31
+  ],
+  "nameOk": true,
+  "net": "/SENS_A0",
+  "netOk": true,
+  "distMm": 3.95
+ },
+ {
+  "label": "AREF",
+  "pad": "A1.18",
+  "padAt": [
+   144.78,
+   108.36
+  ],
+  "labelCentre": [
+   144.78,
+   111.33
+  ],
+  "nameOk": true,
+  "net": "",
+  "netOk": true,
+  "distMm": 2.97
+ }
+]

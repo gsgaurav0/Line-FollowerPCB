@@ -1,0 +1,818 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T15:15:57",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Missing symbol field 'Socket' in footprint",
+            "items": [
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-D1{slash}TX-Pad1))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "0a465cb9-f092-46b8-9121-01d85ca0f047"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-D0{slash}RX-Pad2))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [<no net>] of A1",
+                    "pos": {
+                        "x": 116.84,
+                        "y": 123.6
+                    },
+                    "uuid": "db50fa78-1af2-48d4-8d14-42ae2b034661"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-~{RESET}-Pad3))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [<no net>] of A1",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 123.6
+                    },
+                    "uuid": "f6934716-7acd-4f5e-97be-0d072dd4fc3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-D13-Pad16))",
+            "items": [
+                {
+                    "description": "PTH pad 16 [<no net>] of A1",
+                    "pos": {
+                        "x": 149.86,
+                        "y": 108.36
+                    },
+                    "uuid": "c49275e8-f390-4a84-b176-2d25aa5259c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-3V3-Pad17))",
+            "items": [
+                {
+                    "description": "PTH pad 17 [<no net>] of A1",
+                    "pos": {
+                        "x": 147.32,
+                        "y": 108.36
+                    },
+                    "uuid": "29db1503-e9f4-4c59-b320-004dd61f7fcc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-AREF-Pad18))",
+            "items": [
+                {
+                    "description": "PTH pad 18 [<no net>] of A1",
+                    "pos": {
+                        "x": 144.78,
+                        "y": 108.36
+                    },
+                    "uuid": "8622317e-fd4a-4078-9b4a-06d09fc74bf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-~{RESET}-Pad28))",
+            "items": [
+                {
+                    "description": "PTH pad 28 [<no net>] of A1",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 108.36
+                    },
+                    "uuid": "dc261996-c87c-4805-93ac-bfa552d697f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(A1-VIN-Pad30))",
+            "items": [
+                {
+                    "description": "PTH pad 30 [<no net>] of A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 108.36
+                    },
+                    "uuid": "fa175537-b2de-4419-afb7-6f251a481af4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 113.26,
+                        "y": 132.229999
+                    },
+                    "uuid": "8289ef94-3359-4fe5-958b-df8fcda8bd2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 116.7,
+                        "y": 117.2
+                    },
+                    "uuid": "77e3fc23-837e-4c45-a8ce-d80cd967b399"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 112.9,
+                        "y": 115.65
+                    },
+                    "uuid": "996b7800-a1c6-4199-81e3-df23c7986965"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 104.0
+                    },
+                    "uuid": "cbc61fdc-eb1e-4321-97ac-4bace82c355d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 104.0
+                    },
+                    "uuid": "cbc61fdc-eb1e-4321-97ac-4bace82c355d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 104.0
+                    },
+                    "uuid": "0d78f557-cf31-4bc5-b929-6aa4c3bddd48"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 104.0
+                    },
+                    "uuid": "0d78f557-cf31-4bc5-b929-6aa4c3bddd48"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 146.0
+                    },
+                    "uuid": "6e5ff963-7d10-4b93-83a8-26cb600373bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 146.0
+                    },
+                    "uuid": "6e5ff963-7d10-4b93-83a8-26cb600373bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 146.0
+                    },
+                    "uuid": "e368d01a-eb62-4584-a407-4db0d3b06771"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Mounting Hole without connection')",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 146.0
+                    },
+                    "uuid": "e368d01a-eb62-4584-a407-4db0d3b06771"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 110.36
+                    },
+                    "uuid": "9d79a89d-7f9a-43b7-aff3-73f6dcb401dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 118.72,
+                        "y": 104.75
+                    },
+                    "uuid": "dfba07c8-8c8d-4bc7-948f-0ad9283cb559"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 105.39,
+                        "y": 132.759999
+                    },
+                    "uuid": "89858f40-24c7-4458-9c07-f113b64838fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 154.55,
+                        "y": 137.84
+                    },
+                    "uuid": "ce081e05-9ffd-4398-9716-b760e86acfab"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint LED1",
+                    "pos": {
+                        "x": 144.65,
+                        "y": 130.9
+                    },
+                    "uuid": "4574f7d1-97ae-4cd1-886a-aa39d866f1b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint LED2",
+                    "pos": {
+                        "x": 144.65,
+                        "y": 136.7
+                    },
+                    "uuid": "0909e7c2-de86-4169-99e6-a6aeb81e0f09"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 122.0
+                    },
+                    "uuid": "9708e7c2-8104-4f51-bcc7-8873e06a13a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(SW1-C-Pad3))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [<no net>] of SW1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 126.0
+                    },
+                    "uuid": "e7148b29-9bfd-4947-82f5-bf078f26f267"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 109.26,
+                        "y": 142.91
+                    },
+                    "uuid": "257a61ec-05da-48fc-91ba-9ade89d0967b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 144.31,
+                        "y": 142.91
+                    },
+                    "uuid": "8024d436-b852-4166-8248-fa26915f2dcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 118.95,
+                        "y": 113.34
+                    },
+                    "uuid": "53b3d9e6-d6fd-4820-9811-71a40f744703"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Socket' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 130.39,
+                        "y": 138.73
+                    },
+                    "uuid": "55b85a6a-2a97-47b8-9c52-65ffb7124b9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "BLUEPRINT01.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 104.0
+                    },
+                    "uuid": "0d78f557-cf31-4bc5-b929-6aa4c3bddd48"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 118.95,
+                        "y": 113.34
+                    },
+                    "uuid": "53b3d9e6-d6fd-4820-9811-71a40f744703"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/VIN_PROT] of U1",
+                    "pos": {
+                        "x": 118.95,
+                        "y": 113.34
+                    },
+                    "uuid": "bc920422-ea75-41d7-adbc-50a988395bdd"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of U1",
+                    "pos": {
+                        "x": 118.95,
+                        "y": 115.88
+                    },
+                    "uuid": "02cad9ab-6a5a-4a3d-ad93-41fa186ce2d1"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "PTH pad 3 [+5V] of U1",
+                    "pos": {
+                        "x": 118.95,
+                        "y": 118.42
+                    },
+                    "uuid": "e7ceb718-7af4-4191-9f02-1579dc34012d"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 116.7,
+                        "y": 117.2
+                    },
+                    "uuid": "77e3fc23-837e-4c45-a8ce-d80cd967b399"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 122.0
+                    },
+                    "uuid": "9708e7c2-8104-4f51-bcc7-8873e06a13a3"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 110.36
+                    },
+                    "uuid": "9d79a89d-7f9a-43b7-aff3-73f6dcb401dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 112.9,
+                        "y": 115.65
+                    },
+                    "uuid": "996b7800-a1c6-4199-81e3-df23c7986965"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 110.36
+                    },
+                    "uuid": "9d79a89d-7f9a-43b7-aff3-73f6dcb401dc"
+                },
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 104.0
+                    },
+                    "uuid": "cbc61fdc-eb1e-4321-97ac-4bace82c355d"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 105.3,
+                        "y": 110.36
+                    },
+                    "uuid": "9d79a89d-7f9a-43b7-aff3-73f6dcb401dc"
+                },
+                {
+                    "description": "Footprint A1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 123.6
+                    },
+                    "uuid": "f73486d5-077c-4182-b862-91368334b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 146.5
+                    },
+                    "uuid": "d9911a01-f8e6-4a04-b877-232abd91ca3e"
+                },
+                {
+                    "description": "Polygon of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.58,
+                        "y": 110.36
+                    },
+                    "uuid": "3e573b5f-10ea-49b1-8f5d-2dc7c64e29d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.58,
+                        "y": 107.7
+                    },
+                    "uuid": "a29ff38a-aa7f-46a8-96a6-9575791c194f"
+                },
+                {
+                    "description": "Segment of A1 on F.Silkscreen",
+                    "pos": {
+                        "x": 110.36,
+                        "y": 106.96
+                    },
+                    "uuid": "db2e6b0a-1a09-496d-bab6-80a28b0226b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 110.62,
+                        "y": 118.1
+                    },
+                    "uuid": "d9adb39c-0fa9-42fe-8ce9-ea5af5e1be52"
+                },
+                {
+                    "description": "Segment of A1 on F.Silkscreen",
+                    "pos": {
+                        "x": 110.36,
+                        "y": 106.96
+                    },
+                    "uuid": "db2e6b0a-1a09-496d-bab6-80a28b0226b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

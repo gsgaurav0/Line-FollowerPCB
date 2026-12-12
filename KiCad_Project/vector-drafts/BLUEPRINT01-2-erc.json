@@ -1,0 +1,83 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T22:50:51",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c6dd5ea8-d2de-47ae-9905-b65990dd1b31",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'BLUEPRINT01'",
+                    "items": [
+                        {
+                            "description": "Symbol A1 [Arduino_Nano_Socketed]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 152.4
+                            },
+                            "uuid": "0526f05b-6df1-4b1b-befd-dec2e1f31762"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'BLUEPRINT01'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [TB6612FNG_Module_HW166]",
+                            "pos": {
+                                "x": 320.04,
+                                "y": 152.4
+                            },
+                            "uuid": "6c2f5d57-fa56-4b76-ba98-8093abf06d27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'BLUEPRINT01'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [TB6612FNG_Module_HW166]",
+                            "pos": {
+                                "x": 320.04,
+                                "y": 152.4
+                            },
+                            "uuid": "6c2f5d57-fa56-4b76-ba98-8093abf06d27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "BLUEPRINT01-2.kicad_sch"
+}

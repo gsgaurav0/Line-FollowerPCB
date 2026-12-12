@@ -1,0 +1,15 @@
+# KiCad local history (contains embedded .git), backups, locks, and caches
+.history/
+fp-info-cache
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+~*.lck
+*.kicad_prl
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
