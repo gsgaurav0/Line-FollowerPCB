@@ -9,6 +9,17 @@
 | :---: | :---: |
 | ![ Robotics Controller V1 - Isometric 3D View](1.png) | ![Robotics Controller V1 - Top 3D View](2.png) |
 
+### Component Callouts (`D1` and `C2`)
+
+- **Protection diode (`D1`)** — the large black part visible on the board:
+  - **Package:** SMA (`DO-214AC`) surface-mount diode, footprint `Diode_SMD:D_SMA`.
+  - **Job:** Reverse-polarity protection. Current flows from the power switch output into its anode (pad 2), and its cathode (pad 1, the band side) feeds the LM7805 input, the 100 µF capacitor, and the motor driver's motor supply pin (`VM`).
+  - **Part number:** Not known from the manual. Needs a Schottky diode rated at least 3 A (for example, `SS34` or `SS36`). A 1 A part such as `SS14` or `1N5819` would be too small for the motor current.
+- **5 V decoupling capacitor (`C2`)** — the small part marked `0.1uF`:
+  - **Package:** 0.1 µF (100 nF) ceramic capacitor in `0603` size, footprint `Capacitor_SMD:C_0603_1608Metric`.
+  - **Job:** Sits on the LM7805's 5 V output (one side to `+5V`, the other to `GND`) and keeps the 5 V rail stable.
+  - **Suggested part:** 100 nF, `0603`, `X7R` dielectric, rated 16 V or higher.
+
 ## 1. Project overview
 
 Robotics Controller V1 is an educational robot-controller PCB based on the hardware architecture discussed from the BLUEPRINT 01 reference. The board is intended to control two DC motors, read up to eight analog sensor channels, accept two push-button inputs, and provide two status LEDs.
